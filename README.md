@@ -89,11 +89,51 @@ docker-compose logs -f kamailio-edge
 
 ## 📚 Documentation
 
+**📖 [VIEW MASTER ROADMAP](MASTER-ROADMAP.md)** - Complete 30-week path from beginner to enterprise
+
+**📖 [VIEW COMPLETE INDEX](INDEX.md)** - Master index of all documentation
+
+### Getting Started (Level 0 - Lab)
 | Guide | Description |
 |-------|-------------|
+| **[QUICKSTART.md](QUICKSTART.md)** | 5-minute quick start guide - make your first call |
 | **[TESTING-GUIDE.md](TESTING-GUIDE.md)** | Complete call flow testing scenarios and examples |
 | **[SNGREP-GUIDE.md](SNGREP-GUIDE.md)** | Comprehensive sngrep usage and debugging techniques |
+
+### Foundation (Level 1 - Production Ready)
+| Guide | Description |
+|-------|-------------|
+| **[MASTER-ROADMAP.md](MASTER-ROADMAP.md)** | **⭐ Complete 30-Week Roadmap: Beginner → Enterprise** |
+| **[FOUNDATION-GUIDE.md](FOUNDATION-GUIDE.md)** | Implement auth, database, NAT, TLS, WebSocket, load balancing, CDR (4-8 weeks) |
+| **[ASTERISK-FARM-GUIDE.md](ASTERISK-FARM-GUIDE.md)** | Kamailio as Load Balancer for Asterisk PBX Farm (6-8 hours) |
+
+### Feature Implementation (Level 2-5)
+| Guide | Description |
+|-------|-------------|
+| **[ASTERISK-QUEUES.md](ASTERISK-QUEUES.md)** | ✅ Call queues, agents, strategies, monitoring (1 week) |
+| **ASTERISK-IVR.md** | 📝 IVR menus, multi-level, database-driven (1 week) |
+| **ASTERISK-TIME-ROUTING.md** | 📝 Time groups, conditions, holidays (1 week) |
+| **ASTERISK-ADVANCED-FEATURES.md** | 📝 Ring groups, parking, conferencing (2 weeks) |
+| **ASTERISK-VOICEMAIL.md** | 📝 Voicemail, MWI, email integration (1 week) |
+| **OUTBOUND-ROUTING.md** | 📝 Trunking, LCR, number manipulation (2 weeks) |
+| **CDR-ANALYTICS.md** | 📝 CDR, billing, analytics (2 weeks) |
+
+### Configuration
+| File | Description |
+|------|-------------|
 | **[kamailio.cfg](kamailio-default/kamailio.cfg)** | Annotated Kamailio configuration with routing logic |
+| **[docker-compose.yaml](docker-compose.yaml)** | Docker infrastructure setup |
+
+### Advanced Topics (Level 2-9)
+| Guide | Description |
+|-------|-------------|
+| **[ADVANCED-ROADMAP.md](ADVANCED-ROADMAP.md)** | Next steps after basics: monitoring, HA, scaling, enterprise features |
+| **[COMPLETE-JOURNEY.md](COMPLETE-JOURNEY.md)** | The complete path from lab to enterprise-grade deployment |
+
+### Reference
+| Guide | Description |
+|-------|-------------|
+| **[CHANGES.md](CHANGES.md)** | Detailed changelog of all improvements made |
 
 ## 🔧 Components
 
